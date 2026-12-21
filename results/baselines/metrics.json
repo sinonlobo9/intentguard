@@ -1,0 +1,205 @@
+{
+  "note": "Computed in this repo's sandbox from PolyAI's official CSVs (github.com/PolyAI-LDN/task-specific-datasets), same stratified 90/10 split (seed 42); baselines fit on train+val, scored on the official 3,080-query test set.",
+  "tfidf_v1_settings": {
+    "n": 3080,
+    "accuracy": 0.8577922077922078,
+    "accuracy_ci95": [
+      0.8457792207792207,
+      0.8704545454545455
+    ],
+    "macro_f1": 0.8568045932619897,
+    "nll": 1.2058771786819185,
+    "ece": 0.437553681473631,
+    "coverage_curve": [
+      {
+        "coverage": 1.0,
+        "accuracy": 0.8577922077922078,
+        "threshold": 0.031131390733116937
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.8834586466165414,
+        "threshold": 0.08032494798680564
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.9033189033189033,
+        "threshold": 0.1104615840240068
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.9277597402597403,
+        "threshold": 0.17421190006400394
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.9475881261595547,
+        "threshold": 0.24206007068673102
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9714285714285714,
+        "threshold": 0.392915163624133
+      }
+    ],
+    "handoff_for_97pct_accuracy": {
+      "target": 0.97,
+      "threshold": 0.38804083539999357,
+      "coverage": 0.5051948051948052
+    },
+    "top_confusions": [
+      {
+        "true": "virtual_card_not_working",
+        "pred": "getting_virtual_card",
+        "count": 11
+      },
+      {
+        "true": "virtual_card_not_working",
+        "pred": "get_disposable_virtual_card",
+        "count": 8
+      },
+      {
+        "true": "card_acceptance",
+        "pred": "card_not_working",
+        "count": 7
+      },
+      {
+        "true": "unable_to_verify_identity",
+        "pred": "verify_my_identity",
+        "count": 6
+      },
+      {
+        "true": "pin_blocked",
+        "pred": "get_physical_card",
+        "count": 5
+      },
+      {
+        "true": "why_verify_identity",
+        "pred": "verify_my_identity",
+        "count": 5
+      },
+      {
+        "true": "verify_my_identity",
+        "pred": "why_verify_identity",
+        "count": 5
+      },
+      {
+        "true": "contactless_not_working",
+        "pred": "card_not_working",
+        "count": 4
+      },
+      {
+        "true": "top_up_reverted",
+        "pred": "top_up_failed",
+        "count": 4
+      },
+      {
+        "true": "card_payment_not_recognised",
+        "pred": "extra_charge_on_statement",
+        "count": 4
+      }
+    ],
+    "train_seconds": 4.3
+  },
+  "tfidf_word_char": {
+    "n": 3080,
+    "accuracy": 0.9123376623376623,
+    "accuracy_ci95": [
+      0.9029220779220779,
+      0.9217532467532468
+    ],
+    "macro_f1": 0.9124689540368826,
+    "nll": 0.3877469522457554,
+    "ece": 0.08951435245866858,
+    "coverage_curve": [
+      {
+        "coverage": 1.0,
+        "accuracy": 0.9123376623376623,
+        "threshold": 0.046523601123077116
+      },
+      {
+        "coverage": 0.95,
+        "accuracy": 0.9367737525632263,
+        "threshold": 0.31722243448575754
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.9574314574314574,
+        "threshold": 0.4603478218969831
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.9797077922077922,
+        "threshold": 0.6651917905673862
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.988404452690167,
+        "threshold": 0.8002236905793371
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9941558441558441,
+        "threshold": 0.9267713849263802
+      }
+    ],
+    "handoff_for_97pct_accuracy": {
+      "target": 0.97,
+      "threshold": 0.5776388340296676,
+      "coverage": 0.8451298701298702
+    },
+    "top_confusions": [
+      {
+        "true": "virtual_card_not_working",
+        "pred": "get_disposable_virtual_card",
+        "count": 5
+      },
+      {
+        "true": "verify_my_identity",
+        "pred": "why_verify_identity",
+        "count": 5
+      },
+      {
+        "true": "pending_top_up",
+        "pred": "top_up_failed",
+        "count": 4
+      },
+      {
+        "true": "why_verify_identity",
+        "pred": "unable_to_verify_identity",
+        "count": 4
+      },
+      {
+        "true": "unable_to_verify_identity",
+        "pred": "why_verify_identity",
+        "count": 4
+      },
+      {
+        "true": "top_up_failed",
+        "pred": "top_up_reverted",
+        "count": 4
+      },
+      {
+        "true": "card_arrival",
+        "pred": "card_delivery_estimate",
+        "count": 3
+      },
+      {
+        "true": "fiat_currency_support",
+        "pred": "supported_cards_and_currencies",
+        "count": 3
+      },
+      {
+        "true": "fiat_currency_support",
+        "pred": "exchange_via_app",
+        "count": 3
+      },
+      {
+        "true": "pin_blocked",
+        "pred": "card_not_working",
+        "count": 3
+      }
+    ],
+    "train_seconds": 20.4
+  }
+}

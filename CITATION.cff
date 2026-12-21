@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "IntentGuard"
+abstract: "Banking intent classification with calibration, out-of-scope detection and ONNX serving."
+authors:
+  - family-names: Lobo
+    given-names: Sinon Robinson
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/sinonlobo9/intentguard"

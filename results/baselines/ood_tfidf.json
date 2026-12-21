@@ -1,0 +1,9 @@
+{
+  "auroc_msp": 0.9887,
+  "auroc_energy": 0.9927,
+  "n_in": 3080,
+  "n_out": 40,
+  "model": "TF-IDF word+char LogReg (linear logits)",
+  "oos_flagged_at_95pct_in_scope_recall": 0.975,
+  "note": "In-scope = official Banking77 test set. Out-of-scope = 40 hand-written non-banking queries in data/out_of_scope_sample.txt; a sanity check, not a benchmark. For a proper benchmark use the CLINC150 out-of-scope split."
+}

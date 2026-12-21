@@ -1,0 +1,17 @@
+# Reproduces the original v1 setup (best HPO trial) for an apples-to-apples comparison.
+run_name: lora_v1_reproduce
+method: lora
+model_name: distilbert-base-uncased
+learning_rate: 5.0e-5
+epochs: 5
+batch_size: 16
+warmup_ratio: 0.0
+scheduler: linear
+label_smoothing: 0.0
+early_stopping_patience: 2
+max_length: 128
+lora:
+  r: 8
+  alpha: 32
+  dropout: 0.1
+  target_modules: [q_lin, v_lin]

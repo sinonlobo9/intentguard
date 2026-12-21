@@ -1,0 +1,12 @@
+# Full fine-tuning reference point: every weight is trained.
+run_name: full_finetune
+method: full
+model_name: distilbert-base-uncased
+learning_rate: 5.0e-5
+epochs: 8
+batch_size: 32
+warmup_ratio: 0.06
+scheduler: linear
+label_smoothing: 0.1
+early_stopping_patience: 2
+max_length: 64

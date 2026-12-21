@@ -1,0 +1,17 @@
+# LoRA v2: fixes the under-training seen in v1 (see README "What went wrong in v1").
+run_name: lora_v2
+method: lora
+model_name: distilbert-base-uncased
+learning_rate: 5.0e-4        # LoRA adapters need a much larger LR than full fine-tuning
+epochs: 15
+batch_size: 32
+warmup_ratio: 0.06
+scheduler: cosine
+label_smoothing: 0.1
+early_stopping_patience: 3
+max_length: 64               # 99%+ of Banking77 queries are shorter than this
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.1
+  target_modules: [q_lin, k_lin, v_lin, out_lin, lin1, lin2]   # attention + feed-forward
